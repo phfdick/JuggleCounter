@@ -1,0 +1,14 @@
+# 忽略构建产出
+.gradle/
+build/
+*.jks
+*.keystore
+
+# 忽略IDE文件
+.idea/
+*.iml
+local.properties
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
